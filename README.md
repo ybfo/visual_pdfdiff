@@ -1,5 +1,7 @@
 visual_pdfdiff
 =======
+An extension/modification of https://github.com/cascremers/pdfdiff
+
 
 Command-line tools to inspect the difference between two PDF files.
 This package includes two tools:
